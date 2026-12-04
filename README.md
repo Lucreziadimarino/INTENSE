@@ -1,16 +1,11 @@
 
-
-<div align="center">
-  <img src="./assets/logos/intense-logo.png"
-       alt="INTENSE Project Logo"
-       width="220">
-</div>
-
 <div align="center">
 
-# INTENSE
+<img src="./assets/logos/intense.png"
+     alt="INTENSE Project"
+     width="280">
 
-### Biosignal Processing Toolkit
+# INTENSE Biosignal Processing Toolkit
 
 *Computational methods for reliable EEG processing and quantitative neurophysiological assessment.*
 
@@ -252,74 +247,10 @@ Research activities involving EEG-based technologies include:
 
 The computational methods collected in this repository contribute to the methodological foundations required for reliable EEG processing and quantitative neurophysiological assessment within the broader research framework of INTENSE.
 
+
 ### Funding
 
 The INTENSE Project received financial support from the **Italian Ministry of Economic Development (Ministero dello Sviluppo Economico — MISE)**, now the **Ministry of Enterprises and Made in Italy (Ministero delle Imprese e del Made in Italy — MIMIT)**, within the *Accordi per l'Innovazione* funding programme.
-
-<!-- Confirm official grant reference: F/310148/01/X56. -->
-
-### Project Consortium
-
-The INTENSE Project brings together academic, clinical, and technological partners with complementary expertise in biomedical engineering, neuroscience, rehabilitation, and innovative healthcare technologies.
-
-<table align="center">
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://abmedica.it/">
-        <b>ab medica S.p.A.</b>
-      </a>
-      <br>
-      <sub>Project Coordinator</sub>
-      <br><br>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <br>
-      <a href="https://www.unina.it/">
-        <b>University of Naples Federico II</b>
-      </a>
-      <br>
-      <sub>Academic and Research Partner</sub>
-      <br><br>
-    </td>
-    <td align="center" width="50%">
-      <br>
-      <a href="https://www.unisalento.it/">
-        <b>University of Salento</b>
-      </a>
-      <br>
-      <sub>Academic and Research Partner</sub>
-      <br><br>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <br>
-      <a href="https://www.istituto-besta.it/">
-        <b>Fondazione IRCCS Istituto Neurologico Carlo Besta</b>
-      </a>
-      <br>
-      <sub>Clinical and Research Partner</sub>
-      <br><br>
-    </td>
-    <td align="center">
-      <br>
-      <a href="https://www.hmw.it/">
-        <b>Humanware</b>
-      </a>
-      <br>
-      <sub>Technology Partner</sub>
-      <br><br>
-    </td>
-  </tr>
-</table>
-
-
-### Further Information
-[INTENSE Project — Official project presentation](https://abmedica.it/news/intense-per-supportare-la-riabilitazione-cognitiva-neuromotoria-e-affettiva/)
-
----
 
 ## Citation
 
