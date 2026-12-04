@@ -10,7 +10,7 @@ This repository brings together implementations, ports, adaptations, and reprodu
 
 Each module is self-contained and documented with its theoretical background, software dependencies, parameter settings, usage examples, and known limitations.
 
-> **Project status:** Modules are under active research development and may vary in maturity or supported languages (e.g., Python, Julia). Please consult the `README.md` inside each method's folder before applying a pipeline to new datasets.
+> **Project status:** Modules are under active research development and may vary in maturity or supported languages (e.g., Python, Julia). Please consult the `README.md` inside each method's folder before applying a pipeline to new datasets .
 
 ---
 
