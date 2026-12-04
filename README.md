@@ -13,13 +13,12 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-168A83?style=flat-square)](./LICENSE)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![Julia](https://img.shields.io/badge/Julia-9558B2?style=flat-square&logo=julia&logoColor=white)](https://julialang.org/)
 ![EEG](https://img.shields.io/badge/EEG-Signal%20Processing-254B62?style=flat-square)
 ![Research](https://img.shields.io/badge/Research-INTENSE-254B62?style=flat-square)
 
 <br>
 
-**[Overview](#overview) · [Repository Structure](#repository-structure) · [Software Modules](#software-modules) · [Getting Started](#getting-started) · [Publications](#related-publications) · [Acknowledgments](#acknowledgments)**
+**[Overview](#overview) · [Repository Structure](#repository-structure) · [Getting Started](#getting-started) · [Publications](#related-publications) · [Acknowledgments](#acknowledgments)**
 
 </div>
 
@@ -66,81 +65,17 @@ The INTENSE repository is organized into four complementary methodological modul
 
 <br>
 
-The modules represent independent methodological contributions that can be used individually or combined according to the requirements of a specific research application.
 
-| Module | Methodological Area | Main Objective |
-| :--- | :--- | :--- |
-| **[Potato](./Potato/)** | Signal quality assessment | Automatic artifact detection |
-| **[RCoR](./RCoR/)** | Riemannian geometry | Co-registration of SPD matrices |
-| **[PeakFrequency](https://github.com/Lucreziadimarino/PeakFrequency.jl_INTENSE)** | Spectral analysis | Spectral peak characterization and frequency estimation |
-| **MEMD-ASR** | Multivariate signal decomposition | EEG artifact attenuation and reconstruction |
+The four methodological contributions address complementary aspects of EEG processing and analysis. Each method can be used independently or integrated into a broader processing workflow according to the requirements of a specific research application.
 
-Each module provides dedicated methodological documentation, software implementations, scientific references, and practical examples.
+| Method | Processing Stage | Description | Documentation |
+| :--- | :--- | :--- | :---: |
+| **Improved Riemannian Potato Field (iRPF)** | Artifact detection | Automatic detection and characterization of EEG artifacts based on Riemannian geometry and covariance representations. | [Explore →](./Potato/) |
+| **Multivariate Empirical Mode Decomposition – Artifact Subspace Reconstruction (MEMD-ASR)** | Artifact correction | EEG artifact correction through data-adaptive multivariate signal decomposition and subspace reconstruction, with particular relevance to wearable and low-density EEG systems. | [Explore →](../../tree/MEMD-ASR) |
+| **Riemannian Co-Registration (RCoR)** | Covariance alignment | Co-registration of symmetric positive-definite (SPD) matrices through the alignment of their eigenvector bases within a common reference space. | [Explore →](./RCoR/) |
+| **PeakFrequency** | Spectral analysis | Detection and characterization of EEG spectral peaks accounting for the aperiodic spectral component, including peak frequency and center-of-gravity estimation within user-defined frequency intervals. | [Explore →](../../tree/PeakFrequency) |
 
----
-
-## Software Modules
-
-### 01 · Potato
-
-**EEG Signal Quality Assessment and Artifact Detection**
-
-The Potato module addresses automatic artifact detection and EEG signal quality assessment through covariance-based representations and Riemannian geometry.
-
-It provides computational tools for identifying atypical EEG segments based on their deviation from reference covariance representations.
-
-`EEG preprocessing` `Artifact detection` `Riemannian geometry`
-
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-
-**[Explore Potato →](./Potato/)**
-
----
-
-### 02 · RCoR
-
-**Riemannian Co-Registration**
-
-The RCoR module focuses on the co-registration of symmetric positive-definite (SPD) matrices and the alignment of covariance-based signal representations within a common orthogonal basis.
-
-The methodology supports the comparison and analysis of covariance representations across subjects, sessions, and experimental conditions.
-
-`SPD matrices` `Riemannian geometry` `Covariance alignment`
-
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![Julia](https://img.shields.io/badge/Julia-9558B2?style=flat-square&logo=julia&logoColor=white)](https://julialang.org/)
-
-**[Explore RCoR →](./RCoR/)**
-
----
-
-### 03 · PeakFrequency
-
-**Spectral Peak Detection and Characterization**
-
-PeakFrequency is a Julia package dedicated to the estimation and characterization of spectral peaks in EEG power spectra, accounting for the contribution of the aperiodic spectral background.
-
-The methodology supports individualized spectral analysis through peak frequency estimation and center-of-gravity computation within user-defined frequency intervals, including applications to individual alpha frequency (IAF) estimation.
-
-`Spectral analysis` `Peak frequency` `Aperiodic component` `IAF`
-
-[![Julia](https://img.shields.io/badge/Julia-9558B2?style=flat-square&logo=julia&logoColor=white)](https://julialang.org/)
-
-**[Explore PeakFrequency →](https://github.com/Lucreziadimarino/PeakFrequency.jl_INTENSE)**
-
----
-
-### 04 · MEMD-ASR
-
-**Multivariate Empirical Mode Decomposition and Artifact Subspace Reconstruction**
-
-The MEMD-ASR module addresses artifact attenuation in multichannel EEG recordings through the combined use of Multivariate Empirical Mode Decomposition (MEMD) and Artifact Subspace Reconstruction (ASR).
-
-The methodological framework combines data-adaptive multiscale signal decomposition with subspace-based signal reconstruction, with particular relevance to wearable and low-density EEG systems.
-
-`EEG preprocessing` `MEMD` `ASR` `Artifact attenuation`
-
-<!-- Insert the direct link to the MEMD-ASR branch. -->
+Each method is accompanied by dedicated documentation covering its theoretical foundations, algorithmic implementation, software requirements, practical examples, and associated scientific publications.
 
 ---
 
@@ -164,10 +99,6 @@ Refer to the corresponding module documentation for:
 - Algorithm-specific parameters;
 - Usage instructions and practical examples;
 - Validation procedures and scientific references.
-
-> [!NOTE]
-> The software implementations collected in this repository are intended for scientific research and methodological investigations.
-
 ---
 
 ## Related Publications
