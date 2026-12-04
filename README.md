@@ -29,6 +29,8 @@ Each module is self-contained and documented with its theoretical background, so
 
 # Available Methods
 
+[ADD FIGURE WITH BRANCHES]
+
 The repository currently organizes core signal processing contributions into three main modules, alongside space for future extensions:
 
 ### Potato-Based Artifact Detection (`Potato/`)
@@ -131,6 +133,8 @@ This repository was developed within the INTENSE Project, whose objective is the
 The work has been financially supported by the Ministry of Enterprises and Made in Italy (MIMIT).
 
 The repository collects original implementations, adaptations, and ports of methods proposed in the scientific literature. Individual modules may contain additional acknowledgments and references specific to the original authors and software projects from which they are derived. For authorship information, please refer to the repository contributors and commit history.
+
+[ADD MEMBERS AND INFO ABOUT INTENSE]
 
 [▲ Back to top](#intense-physiological-signal-processing-toolkit)
 
