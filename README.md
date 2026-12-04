@@ -155,6 +155,8 @@ Schiavon, J. (2022). Geometria differenziale delle matrici simmetriche e definit
 
 Additional references are provided within the documentation of the corresponding methods.
 
+[ADD PAPERS RELATED TO INTENSE]
+
 [▲ Back to top](#intense-physiological-signal-processing-toolkit)
 
 ## License
