@@ -308,18 +308,9 @@ The INTENSE Project brings together academic, clinical, and technological partne
   </tr>
 </table>
 
-### Research Team
-
-<!-- Add the official research team members, scientific coordinators, and institutional affiliations. -->
-
-The authors acknowledge the researchers, engineers, clinical partners, and collaborators involved in the INTENSE Project for their scientific, methodological, and technical contributions.
-
-Module-specific authorship, software contributions, and additional acknowledgments are reported in the corresponding documentation.
 
 ### Further Information
-
-- [INTENSE Project — Official project presentation](https://abmedica.it/news/intense-per-supportare-la-riabilitazione-cognitiva-neuromotoria-e-affettiva/)
-- [INTENSE Project — CIRMiS, University of Naples Federico II](https://www.cirmis.unina.it/images/projects/INTENSE.pdf)
+[INTENSE Project — Official project presentation](https://abmedica.it/news/intense-per-supportare-la-riabilitazione-cognitiva-neuromotoria-e-affettiva/)
 
 ---
 
