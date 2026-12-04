@@ -226,13 +226,9 @@ A Method for Optimizing the Artifact Subspace Reconstruction Performance in Low-
 
 ## Acknowledgments
 
-<div align="center">
-
 ### The INTENSE Project
 
 **INtegrated Technologies and ENhanced SEnsing for cognition and rehabilitation**
-
-</div>
 
 This work was carried out within the framework of the **INTENSE Project**, a multidisciplinary research and development initiative aimed at developing innovative technological solutions integrating wearable sensing, artificial intelligence, neurophysiological signal processing, and robotics to support cognitive, neuromotor, and emotional rehabilitation.
 
@@ -248,28 +244,6 @@ Research activities involving EEG-based technologies include:
 The computational methods collected in this repository contribute to the methodological foundations required for reliable EEG processing and quantitative neurophysiological assessment within the broader research framework of INTENSE.
 
 ### Funding
-
-<br>
-
-<div align="center">
-
-<a href="https://www.mimit.gov.it/">
-  <img src="./assets/logos/mimit.png"
-       alt="Ministry of Enterprises and Made in Italy"
-       width="250">
-</a>
-
-<br><br>
-
-<sub><b>Italian Ministry of Enterprises and Made in Italy</b></sub>
-
-<br>
-
-<sub>Accordi per l'Innovazione</sub>
-
-</div>
-
-<br>
 
 The INTENSE Project received financial support from the **Italian Ministry of Economic Development (Ministero dello Sviluppo Economico — MISE)**, now the **Ministry of Enterprises and Made in Italy (Ministero delle Imprese e del Made in Italy — MIMIT)**, within the *Accordi per l'Innovazione* funding programme.
 
@@ -365,18 +339,8 @@ The INTENSE Project brings together academic, clinical, and technological partne
 
 <br>
 
-### Research Team
-
-<!-- Add the official research team members, scientific coordinators, and institutional affiliations. -->
-
-The authors acknowledge the researchers, engineers, clinical partners, and collaborators involved in the INTENSE Project for their scientific, methodological, and technical contributions.
-
-Module-specific authorship, software contributions, and additional acknowledgments are reported in the corresponding documentation.
-
 ### Further Information
-
-- [INTENSE Project — Official project presentation](https://abmedica.it/news/intense-per-supportare-la-riabilitazione-cognitiva-neuromotoria-e-affettiva/)
-- [INTENSE Project — CIRMiS, University of Naples Federico II](https://www.cirmis.unina.it/images/projects/INTENSE.pdf)
+[INTENSE Project — Official project presentation](https://abmedica.it/news/intense-per-supportare-la-riabilitazione-cognitiva-neuromotoria-e-affettiva/)
 
 ---
 
