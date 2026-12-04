@@ -18,7 +18,7 @@
 
 <br>
 
-**[Overview](#overview) · [Repository Structure](#repository-structure) · [Getting Started](#getting-started) · [Publications](#related-publications) · [Acknowledgments](#acknowledgments)**
+**[Overview](#overview) · [Repository Structure](#repository-structure) · [Getting Started](#getting-started) · [Acknowledgments](#acknowledgments)**
 
 </div>
 
@@ -99,62 +99,6 @@ Refer to the corresponding module documentation for:
 - Algorithm-specific parameters;
 - Usage instructions and practical examples;
 - Validation procedures and scientific references.
----
-
-## Related Publications
-
-This section collects scientific publications and methodological reports associated with the research activities carried out within the INTENSE Project and relevant to the software contributions presented in this repository.
-
-Additional theoretical and methodological references are provided in the documentation of each individual module.
-
-### Potato · EEG Signal Quality Assessment
-
-**Arpaia et al. (2025)**
-
-A Systematic Review of Techniques for Artifact Detection and Artifact Category Identification in Electroencephalography from Wearable Devices.
-
-*Sensors*, 25(18), 5770.
-
-[![DOI](https://img.shields.io/badge/DOI-10.3390%2Fs25185770-168A83?style=flat-square)](https://doi.org/10.3390/s25185770)
-
-<!-- Add specific INTENSE publications associated with Potato. -->
-
-### RCoR · Riemannian Co-Registration
-
-<!-- Add INTENSE publications and methodological reports associated with Riemannian co-registration. -->
-
-### PeakFrequency · Spectral Characterization
-
-**Di Marino, L., & Congedo, M.**
-
-PeakFrequency — Spectral Peak Characterization.
-
-Software and associated methodological documentation.
-
-[![Software](https://img.shields.io/badge/GitHub-PeakFrequency.jl-254B62?style=flat-square&logo=github&logoColor=white)](https://github.com/Lucreziadimarino/PeakFrequency.jl_INTENSE)
-
-<!-- Add specific INTENSE publications associated with spectral characterization and individualized frequency estimation. -->
-
-### MEMD-ASR · EEG Artifact Attenuation
-
-**Arpaia, P., Esposito, A., Natalizio, A., Parvis, M., & Pesola, M. (2023)**
-
-Low-Density EEG Correction With Multivariate Decomposition and Subspace Reconstruction.
-
-*IEEE Sensors Journal*, 23(19), 23621–23628.
-
-[![DOI](https://img.shields.io/badge/DOI-10.1109%2FJSEN.2023.3307444-168A83?style=flat-square)](https://doi.org/10.1109/JSEN.2023.3307444)
-
-<br>
-
-**Cataldo et al. (2022)**
-
-A Method for Optimizing the Artifact Subspace Reconstruction Performance in Low-Density EEG.
-
-*IEEE Sensors Journal*, 22(21).
-
-[![Publication](https://img.shields.io/badge/Publication-Full%20Text-254B62?style=flat-square)](https://www.iris.unina.it/retrieve/42f09fca-35a9-490c-b06f-1c8ad992ca6d/A_Method_for_Optimizing_the_Artifact_Subspace_Reconstruction_Performance_in_Low-Density_EEG.pdf)
-
 ---
 
 ## Acknowledgments
