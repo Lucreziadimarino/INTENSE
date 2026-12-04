@@ -301,7 +301,7 @@ The INTENSE Project brings together academic, clinical, and technological partne
     <td align="center" width="50%">
       <br>
       <a href="https://www.unina.it/">
-        <img src="./assets/logos/unina.png"
+        <img src="./assets/logos/federicoii.png"
              alt="University of Naples Federico II"
              height="75">
       </a>
