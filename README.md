@@ -277,13 +277,13 @@ The INTENSE Project brings together academic, clinical, and technological partne
       <a href="https://www.unina.it/">
         <img src="./assets/logos/federicoii.png"
              alt="University of Naples Federico II"
-             height="75">
+             height="60">
       </a>
       &nbsp;&nbsp;
       <a href="https://www.cirmis.unina.it/">
         <img src="./assets/logos/cirmis.png"
              alt="CIRMiS"
-             width="150">
+             width="175">
       </a>
       <br><br>
       <b>University of Naples Federico II</b>
