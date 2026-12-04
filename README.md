@@ -1,4 +1,11 @@
 
+
+<div align="center">
+  <img src="./assets/logos/intense.png"
+       alt="INTENSE Project Logo"
+       width="320">
+</div>
+
 <div align="center">
 
 # INTENSE
