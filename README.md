@@ -247,10 +247,138 @@ Research activities involving EEG-based technologies include:
 
 The computational methods collected in this repository contribute to the methodological foundations required for reliable EEG processing and quantitative neurophysiological assessment within the broader research framework of INTENSE.
 
-
 ### Funding
 
+<br>
+
+<div align="center">
+
+<a href="https://www.mimit.gov.it/">
+  <img src="./assets/logos/mimit.png"
+       alt="Ministry of Enterprises and Made in Italy"
+       width="250">
+</a>
+
+<br><br>
+
+<sub><b>Italian Ministry of Enterprises and Made in Italy</b></sub>
+
+<br>
+
+<sub>Accordi per l'Innovazione</sub>
+
+</div>
+
+<br>
+
 The INTENSE Project received financial support from the **Italian Ministry of Economic Development (Ministero dello Sviluppo Economico — MISE)**, now the **Ministry of Enterprises and Made in Italy (Ministero delle Imprese e del Made in Italy — MIMIT)**, within the *Accordi per l'Innovazione* funding programme.
+
+<!-- Confirm official grant reference: F/310148/01/X56. -->
+
+### Project Consortium
+
+The INTENSE Project brings together academic, clinical, and technological partners with complementary expertise in biomedical engineering, neuroscience, rehabilitation, and innovative healthcare technologies.
+
+<br>
+
+<table align="center">
+  <tr>
+    <td colspan="2" align="center">
+      <br>
+      <a href="https://abmedica.it/">
+        <img src="./assets/logos/abmedica.png"
+             alt="ab medica"
+             width="200">
+      </a>
+      <br><br>
+      <b>ab medica S.p.A.</b>
+      <br>
+      <sub>Project Coordinator</sub>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <br>
+      <a href="https://www.unina.it/">
+        <img src="./assets/logos/unina.png"
+             alt="University of Naples Federico II"
+             height="75">
+      </a>
+      &nbsp;&nbsp;
+      <a href="https://www.cirmis.unina.it/">
+        <img src="./assets/logos/cirmis.png"
+             alt="CIRMiS"
+             width="150">
+      </a>
+      <br><br>
+      <b>University of Naples Federico II</b>
+      <br>
+      <sub>CIRMiS — Interdepartmental Research Centre</sub>
+      <br>
+      <sub>Academic and Research Partner</sub>
+      <br><br>
+    </td>
+    <td align="center" width="50%">
+      <br>
+      <a href="https://www.unisalento.it/">
+        <img src="./assets/logos/unisalento.png"
+             alt="University of Salento"
+             height="85">
+      </a>
+      <br><br>
+      <b>University of Salento</b>
+      <br>
+      <sub>Academic and Research Partner</sub>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <br>
+      <a href="https://www.istituto-besta.it/">
+        <img src="./assets/logos/besta.png"
+             alt="Istituto Neurologico Carlo Besta"
+             height="85">
+      </a>
+      <br><br>
+      <b>Fondazione IRCCS Istituto Neurologico Carlo Besta</b>
+      <br>
+      <sub>Clinical and Research Partner</sub>
+      <br><br>
+    </td>
+    <td align="center" width="50%">
+      <br>
+      <a href="https://www.hmw.it/">
+        <img src="./assets/logos/humanware.png"
+             alt="Humanware"
+             width="200">
+      </a>
+      <br><br>
+      <b>Humanware</b>
+      <br>
+      <sub>Technology Partner</sub>
+      <br><br>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+### Research Team
+
+<!-- Add the official research team members, scientific coordinators, and institutional affiliations. -->
+
+The authors acknowledge the researchers, engineers, clinical partners, and collaborators involved in the INTENSE Project for their scientific, methodological, and technical contributions.
+
+Module-specific authorship, software contributions, and additional acknowledgments are reported in the corresponding documentation.
+
+### Further Information
+
+- [INTENSE Project — Official project presentation](https://abmedica.it/news/intense-per-supportare-la-riabilitazione-cognitiva-neuromotoria-e-affettiva/)
+- [INTENSE Project — CIRMiS, University of Naples Federico II](https://www.cirmis.unina.it/images/projects/INTENSE.pdf)
+
+---
 
 ## Citation
 
@@ -284,6 +412,12 @@ Third-party software and external dependencies remain subject to their respectiv
 
 <br>
 
+<img src="./assets/logos/intense.png"
+     alt="INTENSE Project"
+     width="100">
+
+<br>
+
 **INTENSE**
 
 *INtegrated Technologies and ENhanced SEnsing for cognition and rehabilitation*
@@ -296,6 +430,6 @@ Third-party software and external dependencies remain subject to their respectiv
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-168A83?style=flat-square)](./LICENSE)
 
-**[Back to top ↑](#intense)**
+**[Back to top ↑](#intense-biosignal-processing-toolkit)**
 
 </div>
