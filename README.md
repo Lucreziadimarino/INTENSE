@@ -3,7 +3,7 @@
 <div align="center">
   <img src="./assets/logos/intense-logo.png"
        alt="INTENSE Project Logo"
-       width="320">
+       width="220">
 </div>
 
 <div align="center">
