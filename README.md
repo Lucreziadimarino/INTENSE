@@ -2,7 +2,7 @@
   <img src="RCoR/assets/intense-logo.png" alt="INTENSE Project Logo" width="220"/>
 </p>
 
-# INTENSE Physiological Signal Processing Toolkit
+# INTENSE Biosignal Processing Toolkit
 
 A collection of physiological signal processing algorithms, artifact-removal pipelines, and research utilities, with a primary focus on electroencephalography (EEG) and related biosignals.
 
