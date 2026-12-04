@@ -52,7 +52,7 @@ The INTENSE repository is organized into four complementary methodological modul
 
 <div align="center">
 
-<img src="./assets/intense_overview.svg"
+<img src="./assets/intense_overview.png"
      alt="Methodological organization of the INTENSE repository"
      width="95%">
 
