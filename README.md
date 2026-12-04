@@ -50,17 +50,19 @@ The INTENSE repository is organized into four complementary methodological modul
 
 <br>
 
+
 <div align="center">
 
-<img src="./assets/intense_overview.png"
+<img src="./assets/logos/intense_overview.png"
      alt="Methodological organization of the INTENSE repository"
-     width="95%">
+     width="100%">
 
 <br>
 
-<sub><b>Figure 1.</b> Overview of the INTENSE repository and its methodological contributions.</sub>
+<sub><b>Figure 1.</b> Overview of the INTENSE Biosignal Processing Toolkit and its methodological contributions to EEG processing and analysis. Illustrative representations of the four methods.</sub>
 
 </div>
+
 
 <br>
 
