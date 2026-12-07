@@ -1,171 +1,276 @@
-<p align="center">
-  <img src="RCoR/assets/intense-logo.png" alt="INTENSE Project Logo" width="220"/>
-</p>
+
+<div align="center">
+
+<img src="./assets/logos/intense.png"
+     alt="INTENSE Project"
+     width="280">
 
 # INTENSE Biosignal Processing Toolkit
 
-A collection of physiological signal processing algorithms, artifact-removal pipelines, and research utilities, with a primary focus on electroencephalography (EEG) and related biosignals.
+*Computational methods for reliable EEG processing and quantitative neurophysiological assessment.*
 
-This repository brings together implementations, ports, adaptations, and reproducible workflows developed or maintained within the **INTENSE Project**. It spans complementary methodological families—including **Riemannian geometry on symmetric positive-definite (SPD) manifolds** and **multivariate signal decomposition / subspace reconstruction**—to support standardized preprocessing, quality control, and downstream machine learning applications.
+<br>
 
-Each module is self-contained and documented with its theoretical background, software dependencies, parameter settings, usage examples, and known limitations.
+[![License: MIT](https://img.shields.io/badge/License-MIT-168A83?style=flat-square)](./LICENSE)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+![EEG](https://img.shields.io/badge/EEG-Signal%20Processing-254B62?style=flat-square)
+![Research](https://img.shields.io/badge/Research-INTENSE-254B62?style=flat-square)
 
-> **Project status:** Modules are under active research development and may vary in maturity or supported languages (e.g., Python, Julia). Please consult the `README.md` inside each method's folder before applying a pipeline to new datasets.
+<br>
 
----
+**[Overview](#overview) · [Repository Structure](#repository-structure) · [Getting Started](#getting-started) · [Acknowledgments](#acknowledgments)**
 
-## Table of Contents
-
-- [Available Methods](#available-methods)
-- [Repository Structure](#repository-structure)
-- [Installation](#installation)
-- [Data Validation and Usage Guidelines](#data-validation-and-usage-guidelines)
-- [About the Authors and Acknowledgments](#about-the-authors-and-acknowledgments)
-- [Contributing](#contributing)
-- [References](#references)
-- [License](#license)
+</div>
 
 ---
 
-# Available Methods
+## Overview
 
-[ADD FIGURE WITH BRANCHES]
+The increasing adoption of wearable electroencephalography (EEG) in real-world applications introduces significant methodological challenges related to signal quality, artifact contamination, inter-subject and inter-session variability, and the reliable extraction of neurophysiological features.
 
-The repository currently organizes core signal processing contributions into three main modules, alongside space for future extensions:
+Addressing these challenges is particularly relevant in the context of cognitive assessment, brain–computer interfaces (BCIs), neurofeedback, and neurorehabilitation, where the reliability of physiological measurements plays a fundamental role in the interpretation of brain activity and the development of personalized technological solutions.
 
-### Potato-Based Artifact Detection (`Potato/`)
-Methods based on *Potato Field* concepts and Riemannian distance metrics on covariance matrices for automated EEG quality assessment and outlier rejection.
-- **Main use cases:** automatic detection of artifact-contaminated epochs, continuous signal quality monitoring, and baseline-referenced outlier filtering.
-- **Contents:** modular Python pipeline (`potato_config.py`, `irpf_utils.py`, `run_irpf.py`, `full_irpf_python_only.py`), diagnostic plotting utilities (`diagnostic_plot.py`), and an interactive walkthrough (`example_irpf.ipynb`).
+This repository collects computational methods, software implementations, and research contributions developed or investigated within the framework of the **INTENSE Project — INtegrated Technologies and ENhanced SEnsing for cognition and rehabilitation**.
 
-### Riemannian Co-Registration (`RCoR/`)
-Tools for co-registering collections of real symmetric positive-definite (SPD) matrices into a common orthogonal eigenvector basis while resolving eigenvector sign ambiguities via nuclear-norm maximization.
-- **Main use cases:** cross-subject, cross-session, or cross-condition alignment of covariance representations and computation of Riemannian-aligned reference matrices.
-- **Contents:** independent **Python** (`python/rcor_nuclear/`) and **Julia** (`julia/RR_nuclear_optimized_final.jl`) implementations, synthetic benchmark datasets, and comparative visualization scripts (`examples/`).
+The repository brings together complementary methodological approaches based on advanced signal processing, Riemannian geometry, multivariate signal decomposition, and spectral analysis, with a particular focus on:
 
-### MEMD-ASR (`MEMD-ASR/`)
-Preprocessing and artifact-attenuation pipelines combining **Multivariate Empirical Mode Decomposition (MEMD)** with **Artifact Subspace Reconstruction (ASR)**.
-- **Main use cases:** data-driven multi-scale decomposition and non-stationary artifact suppression in low- and high-density EEG recordings without relying on fixed basis functions.
-- **Contents:** implementation variants, parameter guidelines, and usage examples detailed in the module's dedicated documentation.
+- **Signal quality assessment** and automatic artifact detection;
+- **Artifact attenuation** through multivariate signal decomposition and reconstruction;
+- **Covariance-based representations** and Riemannian alignment;
+- **Spectral characterization** and individualized frequency estimation.
 
-### Planned & Extensible Modules
-The repository is structured to accommodate additional physiological signal processing workflows, including:
-- spectral parameterization, filtering, and narrowband denoising utilities;
-- multimodal biosignal synchronization and quality control tools;
-- feature extraction and tangent-space / manifold representations for machine learning.
-
-[▲ Back to top](#intense-physiological-signal-processing-toolkit)
+The overarching objective is to support reliable, transparent, and reproducible neurophysiological assessment by providing computational tools that address methodological challenges arising in EEG-based research and application-oriented scenarios.
 
 ---
 
 ## Repository Structure
 
-```text
-Riemann/  # (or INTENSE-Physiological-Signal-Processing)
-├── Potato/
-│   ├── README.md
-│   ├── requirements.txt
-│   ├── potato_config.py
-│   ├── irpf_utils.py
-│   ├── diagnostic_plot.py
-│   ├── full_irpf_python_only.py
-│   ├── run_irpf.py
-│   └── example_irpf.ipynb
-│
-├── RCoR/
-│   ├── README.md
-│   ├── pyproject.toml
-│   ├── assets/
-│   ├── examples/
-│   ├── julia/
-│   └── python/
-│       └── rcor_nuclear/
-│
-├── MEMD-ASR/
-│   ├── README.md
-│   └── ...
-│
-├── LICENSE
-└── README.md
-```
+The INTENSE repository is organized into four complementary methodological modules, covering different aspects of EEG processing and analysis.
 
-## Installation
+<br>
 
-Each method may have specific dependencies. Install the requirements provided within the corresponding folder. For example:
 
-```bash
-cd Potato
-pip install -r requirements.txt
-```
+<div align="center">
 
-Or, for the Python package in RCoR/:
+<img src="./assets/logos/intense_overview.png"
+     alt="Methodological organization of the INTENSE repository"
+     width="100%">
+
+<br>
+
+<sub><b>Figure 1.</b> Overview of the INTENSE Biosignal Processing Toolkit and its methodological contributions to EEG processing and analysis. Illustrative representations of the four methods.</sub>
+
+</div>
+
+
+<br>
+
+
+The four methodological contributions address complementary aspects of EEG processing and analysis. Each method can be used independently or integrated into a broader processing workflow according to the requirements of a specific research application.
+
+| Method | Processing Stage | Description | Documentation |
+| :--- | :--- | :--- | :---: |
+| **Improved Riemannian Potato Field (iRPF)** | Artifact detection | Automatic detection and characterization of EEG artifacts based on Riemannian geometry and covariance representations. | [Explore →](./Potato/) |
+| **Multivariate Empirical Mode Decomposition – Artifact Subspace Reconstruction (MEMD-ASR)** | Artifact correction | EEG artifact correction through data-adaptive multivariate signal decomposition and subspace reconstruction, with particular relevance to wearable and low-density EEG systems. | [Explore →](../../tree/MEMD-ASR) |
+| **Riemannian Co-Registration (RCoR)** | Covariance alignment | Co-registration of symmetric positive-definite (SPD) matrices through the alignment of their eigenvector bases within a common reference space. | [Explore →](./RCoR/) |
+| **PeakFrequency** | Spectral analysis | Detection and characterization of EEG spectral peaks accounting for the aperiodic spectral component, including peak frequency and center-of-gravity estimation within user-defined frequency intervals. | [Explore →](../../tree/PeakFrequency) |
+
+Each method is accompanied by dedicated documentation covering its theoretical foundations, algorithmic implementation, software requirements, practical examples, and associated scientific publications.
+
+---
+
+## Getting Started
+
+Clone the repository:
 
 ```bash
-cd RCoR
-python -m pip install -e ".[plot]"
+git clone https://github.com/Lucreziadimarino/INTENSE.git
+cd INTENSE
 ```
 
-Method-specific instructions, Julia setup details, notebooks, and examples are provided alongside each implementation.
+INTENSE is organized as a modular research toolkit rather than a single installable software package.
 
-[▲ Back to top](#intense-physiological-signal-processing-toolkit)
+Each module has its own software requirements, dependencies, configuration procedures, and usage instructions.
 
-## Data Validation and Usage Guidelines
-These tools are intended for research and development purposes. Before applying a method to a new dataset, ensure that:
-- data format and channel ordering are correct;
-- signal units and sampling rates are consistent with the method requirements;
-- assumptions behind the processing procedure are appropriate for the target data;
-- outputs are validated against references, publications, or established implementations whenever possible.
+Refer to the corresponding module documentation for:
 
-For reproducibility, always document:
-- preprocessing parameters;
-- software versions;
-- channel selections;
-- filtering settings;
-- artifact rejection criteria.
+- Software installation and environment configuration;
+- Input data requirements;
+- Algorithm-specific parameters;
+- Usage instructions and practical examples;
+- Validation procedures and scientific references.
+---
 
-Do not upload identifiable recordings, credentials, or other sensitive data to the repository. Whenever possible, provide instructions for obtaining or preparing example datasets instead of distributing raw data.
+## Acknowledgments
 
-[▲ Back to top](#intense-physiological-signal-processing-toolkit)
+### The INTENSE Project
 
-## About the Authors and Acknowledgments
-This repository was developed within the INTENSE Project, whose objective is the development and validation of advanced methods for physiological signal processing and analysis.
+**INtegrated Technologies and ENhanced SEnsing for cognition and rehabilitation**
 
-The work has been financially supported by the Ministry of Enterprises and Made in Italy (MIMIT).
+This work was carried out within the framework of the **INTENSE Project**, a multidisciplinary research and development initiative aimed at developing innovative technological solutions integrating wearable sensing, artificial intelligence, neurophysiological signal processing, and robotics to support cognitive, neuromotor, and emotional rehabilitation.
 
-The repository collects original implementations, adaptations, and ports of methods proposed in the scientific literature. Individual modules may contain additional acknowledgments and references specific to the original authors and software projects from which they are derived. For authorship information, please refer to the repository contributors and commit history.
+The project investigates advanced approaches for physiological monitoring and neurophysiological assessment in real-world environments, with the aim of improving the reliability, personalization, and effectiveness of assessment and rehabilitation procedures.
 
-[ADD MEMBERS AND INFO ABOUT INTENSE]
+Research activities involving EEG-based technologies include:
 
-[▲ Back to top](#intense-physiological-signal-processing-toolkit)
+- Assessment of executive function fatigue during gait execution and investigation of fall prevention strategies;
+- Neurophysiological monitoring of learning processes during robot-assisted surgical training;
+- Neurofeedback-based approaches for emotional regulation;
+- Motor imagery-based brain–computer interfaces and exergaming for Parkinson's disease rehabilitation.
+
+The computational methods collected in this repository contribute to the methodological foundations required for reliable EEG processing and quantitative neurophysiological assessment within the broader research framework of INTENSE.
+
+### Funding
+
+The INTENSE Project received financial support from the **Italian Ministry of Economic Development (Ministero dello Sviluppo Economico — MISE)**, now the **Ministry of Enterprises and Made in Italy (Ministero delle Imprese e del Made in Italy — MIMIT)**, within the *Accordi per l'Innovazione* funding programme.
+
+<!-- Confirm official grant reference: F/310148/01/X56. -->
+
+### Project Consortium
+
+The INTENSE Project brings together academic, clinical, and technological partners with complementary expertise in biomedical engineering, neuroscience, rehabilitation, and innovative healthcare technologies.
+
+<br>
+
+<table align="center">
+  <tr>
+    <td colspan="2" align="center">
+      <br>
+      <a href="https://abmedica.it/">
+        <img src="./assets/logos/abmedica.png"
+             alt="ab medica"
+             width="200">
+      </a>
+      <br><br>
+      <b>ab medica S.p.A.</b>
+      <br>
+      <sub>Project Coordinator</sub>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <br>
+      <a href="https://www.unina.it/">
+        <img src="./assets/logos/federicoii.png"
+             alt="University of Naples Federico II"
+             height="60">
+      </a>
+      &nbsp;&nbsp;
+      <a href="https://www.cirmis.unina.it/">
+        <img src="./assets/logos/cirmis.png"
+             alt="CIRMiS"
+             width="175">
+      </a>
+      <br><br>
+      <b>University of Naples Federico II</b>
+      <br>
+      <sub>CIRMiS — Interdepartmental Research Centre</sub>
+      <br>
+      <sub>Academic and Research Partner</sub>
+      <br><br>
+    </td>
+    <td align="center" width="50%">
+      <br>
+      <a href="https://www.unisalento.it/">
+        <img src="./assets/logos/unisalento.png"
+             alt="University of Salento"
+             height="85">
+      </a>
+      <br><br>
+      <b>University of Salento</b>
+      <br>
+      <sub>Academic and Research Partner</sub>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <br>
+      <a href="https://www.istituto-besta.it/">
+        <img src="./assets/logos/besta.png"
+             alt="Istituto Neurologico Carlo Besta"
+             height="85">
+      </a>
+      <br><br>
+      <b>Fondazione IRCCS Istituto Neurologico Carlo Besta</b>
+      <br>
+      <sub>Clinical and Research Partner</sub>
+      <br><br>
+    </td>
+    <td align="center" width="50%">
+      <br>
+      <a href="https://www.hmw.it/">
+        <img src="./assets/logos/humanware.png"
+             alt="Humanware"
+             width="200">
+      </a>
+      <br><br>
+      <b>Humanware</b>
+      <br>
+      <sub>Technology Partner</sub>
+      <br><br>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+### Further Information
+[INTENSE Project — Official project presentation](https://abmedica.it/news/intense-per-supportare-la-riabilitazione-cognitiva-neuromotoria-e-affettiva/)
+
+---
+
+## Citation
+
+If you use the software implementations provided in this repository in academic or scientific work, please acknowledge the corresponding software contribution and cite the relevant methodological publications listed in the module-specific documentation.
+
+When appropriate, please also acknowledge the INTENSE Project.
+
+---
 
 ## Contributing
-Contributions, suggestions, bug reports, and feature requests are welcome. If you encounter a problem, please open a GitHub Issue and provide:
-- the affected method or processing pipeline;
-- software version and dependency information;
-- operating system details;
-- a minimal reproducible example;
-- expected and observed behavior.
 
-To protect privacy and ensure compliance with data-protection regulations, please do not upload identifiable recordings, private datasets, credentials, or proprietary validation artifacts.
+Scientific discussions, methodological suggestions, software improvements, and contributions aimed at enhancing reproducibility are welcome.
 
-[▲ Back to top](#intense-physiological-signal-processing-toolkit)
+Users are encouraged to report issues, propose improvements, and provide feedback through the [GitHub Issues](https://github.com/Lucreziadimarino/INTENSE/issues) section.
 
-## References
-Each method folder contains references to the original scientific publications and software projects on which the implementation is based. Repository-wide references may be listed here as the project evolves.
+When reporting an issue, please include the affected module, the software environment, and a minimal reproducible example whenever possible.
 
-General References
-
-Schiavon, J. (2022). Geometria differenziale delle matrici simmetriche e definite positive per applicazioni statistiche. PhD Thesis, University of Padua, Italy. https://hdl.handle.net/11577/3449438
-
-Additional references are provided within the documentation of the corresponding methods.
-
-[ADD PAPERS RELATED TO INTENSE]
-
-[▲ Back to top](#intense-physiological-signal-processing-toolkit)
+---
 
 ## License
-Please verify both the repository license and the licenses of any original implementations, ports, or source projects before redistribution. Appropriate attribution should always be maintained for third-party methods and software.
 
-The license adopted by this repository is specified in the LICENSE file.
+This repository is released under the [MIT License](./LICENSE).
 
-[▲ Back to top](#intense-physiological-signal-processing-toolkit)
+The software may be freely used, modified, and distributed for research, educational, and commercial purposes, subject to the conditions specified in the license.
+
+Third-party software and external dependencies remain subject to their respective licenses.
+
+---
+
+<div align="center">
+
+<br>
+
+<img src="./assets/logos/intense.png"
+     alt="INTENSE Project"
+     width="100">
+
+<br>
+
+**INTENSE**
+
+*INtegrated Technologies and ENhanced SEnsing for cognition and rehabilitation*
+
+<br>
+
+<sub>Research · Signal Processing · Neurophysiology · Rehabilitation</sub>
+
+<br><br>
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-168A83?style=flat-square)](./LICENSE)
+
+**[Back to top ↑](#intense-biosignal-processing-toolkit)**
+
+</div>
