@@ -1,3 +1,14 @@
+**We implemented MEMD–ASR (Multivariate Empirical Mode Decomposition – Artifact Subspace Reconstruction) in Python to reduce high-amplitude artifacts, such as movement artifacts, in multichannel EEG in Python-based EEG analyses.
+
+·         MAIN_MEMD_pipeline_matlablike_.py runs the offline workflow, and EDF_io_utils_.py reads the EEG recordings and artifact annotations and exports the cleaned EEG as an EDF file.
+
+·         MEMD_ASR_all_functions_matlablike_.py uses MEMD to decompose the EEG channels jointly into intrinsic mode functions (IMFs), groups low-amplitude modes, and sums the cleaned modes to reconstruct each channel.
+
+·         ASR_functions_.py uses Artifact Subspace Reconstruction (ASR) to learn variance thresholds from clean resting-state EEG and attenuate components that exceed those thresholds.
+
+The developed novel Python code smooths variance estimates across windows, gradually attenuates high-variance components, and blends overlapping windows with Hann weighting to reduce discontinuities. It also uses cross-correlation to correct residual timing offsets before reporting relative root mean square error (RRMSE) and band-wise relative mean absolute error (RMAE) separately for artifact and clean intervals. This lets us assess how much artifact was removed and how much the clean EEG changed.**
+
+
 ***Python files:***
 
 **Python code at Location:**
