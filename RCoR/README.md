@@ -962,15 +962,6 @@ RCoR contributes to the project research activities focused on **software for ge
 
 Further information about the project, its research objectives, and institutional partners is available in the main repository.
 
-<div align="center">
-
-<a href="../">
-<img src="../assets/logos/intense.png" width="120" alt="INTENSE logo">
-</a>
-
-**[INTENSE Biosignal Processing Toolkit](../)**
-
-</div>
 
 [▲ Index](#index)
 
