@@ -227,7 +227,7 @@ If you use the software provided in this repository in academic or scientific wo
 
 Each module includes dedicated documentation reporting publications resulting from the INTENSE Project and the methodological literature supporting its implementation.
 
-- [Improved Riemannian Potato Field (iRPF)](./iRPF/)
+- [Improved Riemannian Potato Field (iRPF)](./Potato/)
 - [Multivariate Empirical Mode Decomposition – Artifact Subspace Reconstruction (MEMD-ASR)](./MEMD-ASR/)
 - [Riemannian Co-Registration (RCoR)](./RCoR/)
 - [PeakFrequency](./PeakFrequency/)
