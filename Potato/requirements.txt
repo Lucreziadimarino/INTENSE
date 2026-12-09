@@ -1,6 +1,7 @@
 # Core numerical and signal-processing dependencies
 numpy
 scipy
+pandas
 scikit-learn
 pyriemann
 
