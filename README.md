@@ -123,14 +123,6 @@ The project also addresses the integration of monitoring and rehabilitation tech
 
 The INTENSE Project received financial support from the **Italian Ministry of Economic Development (Ministero dello Sviluppo Economico — MISE)**, now the **Ministry of Enterprises and Made in Italy (Ministero delle Imprese e del Made in Italy — MIMIT)**, within the framework of the *Accordi per l'Innovazione* funding programme, pursuant to the Ministerial Decree of 31 December 2021.
 
-<div align="center">
-
-<img src="./assets/logos/mimit.png"
-     alt="Ministry of Enterprises and Made in Italy"
-     width="200">
-
-</div>
-
 ### Project Consortium
 
 The INTENSE Project is coordinated by **ab medica S.p.A.** and brings together academic, clinical, and technological partners with complementary expertise in biomedical engineering, neuroscience, rehabilitation, and innovative healthcare technologies.
