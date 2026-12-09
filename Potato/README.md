@@ -70,7 +70,6 @@ Install the required dependencies:
 
 ```bash
 python -m pip install -r requirements.txt
-python -m pip install pandas
 ```
 
 The implementation is organized into reusable Python modules and can be executed locally or within Jupyter Notebook environments.
