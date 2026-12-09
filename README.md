@@ -11,14 +11,14 @@
 
 <br>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-168A83?style=flat-square)](./LICENSE)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-168A83?style=flat-square)](./LICENSE)
 ![EEG](https://img.shields.io/badge/EEG-Signal%20Processing-254B62?style=flat-square)
 ![Research](https://img.shields.io/badge/Research-INTENSE-254B62?style=flat-square)
 
 <br>
 
-**[Overview](#overview) · [Repository Structure](#repository-structure) · [Getting Started](#getting-started) · [Acknowledgments](#acknowledgments)**
+**[Overview](#overview) · [Repository Structure](#repository-structure) · [Getting Started](#getting-started) · [Acknowledgments](#acknowledgments) · [Citation](#citation) · [License](#license)**
 
 </div>
 
@@ -26,56 +26,56 @@
 
 ## Overview
 
-The increasing adoption of wearable electroencephalography (EEG) in real-world applications introduces significant methodological challenges related to signal quality, artifact contamination, inter-subject and inter-session variability, and the reliable extraction of neurophysiological features.
+The increasing adoption of wearable electroencephalography (EEG) introduces methodological challenges related to signal quality, artifact contamination, and variability across individuals and recording sessions.
 
-Addressing these challenges is particularly relevant in the context of cognitive assessment, brain–computer interfaces (BCIs), neurofeedback, and neurorehabilitation, where the reliability of physiological measurements plays a fundamental role in the interpretation of brain activity and the development of personalized technological solutions.
+Addressing these challenges is particularly relevant to the development of reliable EEG-based technologies supporting cognitive, neuromotor, and affective rehabilitation.
 
-This repository collects computational methods, software implementations, and research contributions developed or investigated within the framework of the **INTENSE Project — INtegrated Technologies and ENhanced SEnsing for cognition and rehabilitation**.
+The **INTENSE Biosignal Processing Toolkit** is a collection of open-source Python software implementations developed or adapted within the framework of the **INTENSE Project — INtegrated Technologies and ENhanced SEnsing for cognition and rehabilitation**.
 
-The repository brings together complementary methodological approaches based on advanced signal processing, Riemannian geometry, multivariate signal decomposition, and spectral analysis, with a particular focus on:
+The repository contributes to two complementary research activities defined within the project:
 
-- **Signal quality assessment** and automatic artifact detection;
-- **Artifact attenuation** through multivariate signal decomposition and reconstruction;
-- **Covariance-based representations** and Riemannian alignment;
-- **Spectral characterization** and individualized frequency estimation.
+- **Software for biosignal processing and classification on portable devices:** development of software applications for artifact removal from biosignals acquired using low-channel-count devices and for biosignal classification with limited processing latency, supporting diagnostic and rehabilitation applications.
 
-The overarching objective is to support reliable, transparent, and reproducible neurophysiological assessment by providing computational tools that address methodological challenges arising in EEG-based research and application-oriented scenarios.
+- **Software for generalization in biosignal classification:** development of software for offline analysis of large volumes of biosignal data, aimed at updating classification strategies and identifying features that are increasingly robust to inter-subject and inter-session variability.
+
+Within this framework, the toolkit specifically addresses EEG processing and analysis, providing computational tools for artifact management and the mitigation of inter-subject variability.
+
+Its overarching objective is to support reliable, transparent, and reproducible EEG processing and quantitative neurophysiological assessment.
 
 ---
 
 ## Repository Structure
 
-The INTENSE repository is organized into four complementary methodological modules, covering different aspects of EEG processing and analysis.
+The INTENSE Biosignal Processing Toolkit comprises four complementary methodological modules addressing different aspects of EEG processing and analysis.
 
 <br>
-
 
 <div align="center">
 
 <img src="./assets/logos/intense_overview.png"
-     alt="Methodological organization of the INTENSE repository"
+     alt="Methodological organization of the INTENSE Biosignal Processing Toolkit"
      width="100%">
 
 <br>
 
-<sub><b>Figure 1.</b> Overview of the INTENSE Biosignal Processing Toolkit and its methodological contributions to EEG processing and analysis. Illustrative representations of the four methods.</sub>
+<sub><b>Figure 1.</b> Overview of the INTENSE Biosignal Processing Toolkit and illustrative representations of its four methodological contributions.</sub>
 
 </div>
 
-
 <br>
 
+| Method | Research Objective | Processing Stage | Description | Documentation |
+| :--- | :--- | :--- | :--- | :---: |
+| **Improved Riemannian Potato Field (iRPF)** | Biosignal processing and classification on portable devices | Artifact detection | Automatic EEG artifact detection and signal quality assessment based on Riemannian geometry. | [Explore →](./iRPF/) |
+| **Multivariate Empirical Mode Decomposition – Artifact Subspace Reconstruction (MEMD-ASR)** | Biosignal processing and classification on portable devices | Artifact correction | Artifact attenuation in low-density EEG recordings through multivariate signal decomposition and subspace reconstruction. | [Explore →](./MEMD-ASR/) |
+| **Riemannian Co-Registration (RCoR)** | Generalization in biosignal classification | Spatial alignment | Spatial alignment of covariance-based EEG representations to address inter-subject variability while preserving their individual eigenvalue distributions. | [Explore →](./RCoR/) |
+| **PeakFrequency** | Generalization in biosignal classification | Frequency alignment support | Automated estimation of individual EEG spectral peak frequencies, accounting for the aperiodic spectral component, to support inter-subject alignment in the frequency domain. | [Explore →](./PeakFrequency/) |
 
-The four methodological contributions address complementary aspects of EEG processing and analysis. Each method can be used independently or integrated into a broader processing workflow according to the requirements of a specific research application.
+Each module can be used independently or integrated into broader EEG processing and analysis workflows according to the methodological requirements of a specific research application.
 
-| Method | Processing Stage | Description | Documentation |
-| :--- | :--- | :--- | :---: |
-| **Improved Riemannian Potato Field (iRPF)** | Artifact detection | Automatic detection and characterization of EEG artifacts based on Riemannian geometry and covariance representations. | [Explore →](./Potato/) |
-| **Multivariate Empirical Mode Decomposition – Artifact Subspace Reconstruction (MEMD-ASR)** | Artifact correction | EEG artifact correction through data-adaptive multivariate signal decomposition and subspace reconstruction, with particular relevance to wearable and low-density EEG systems. | [Explore →](../../tree/MEMD-ASR) |
-| **Riemannian Co-Registration (RCoR)** | Covariance alignment | Co-registration of symmetric positive-definite (SPD) matrices through the alignment of their eigenvector bases within a common reference space. | [Explore →](./RCoR/) |
-| **PeakFrequency** | Spectral analysis | Detection and characterization of EEG spectral peaks accounting for the aperiodic spectral component, including peak frequency and center-of-gravity estimation within user-defined frequency intervals. | [Explore →](../../tree/PeakFrequency) |
+Dedicated documentation is provided for each method, including its mathematical foundations, Python implementation, software requirements, application programming interface (API), and practical examples.
 
-Each method is accompanied by dedicated documentation covering its theoretical foundations, algorithmic implementation, software requirements, practical examples, and associated scientific publications.
+Scientific publications resulting from research activities carried out within the INTENSE Project, together with the methodological references supporting each implementation, are reported in the documentation of the corresponding modules.
 
 ---
 
@@ -88,17 +88,21 @@ git clone https://github.com/Lucreziadimarino/INTENSE.git
 cd INTENSE
 ```
 
-INTENSE is organized as a modular research toolkit rather than a single installable software package.
+The INTENSE Biosignal Processing Toolkit is organized as a modular collection of Python software implementations rather than a single installable package.
 
-Each module has its own software requirements, dependencies, configuration procedures, and usage instructions.
+Each module has its own dependencies, installation procedures, input data requirements, and usage instructions.
 
-Refer to the corresponding module documentation for:
+Select the method of interest from the [Repository Structure](#repository-structure) section and follow the instructions provided in its dedicated README.
+
+The module-specific documentation includes:
 
 - Software installation and environment configuration;
-- Input data requirements;
-- Algorithm-specific parameters;
-- Usage instructions and practical examples;
-- Validation procedures and scientific references.
+- Mathematical foundations and algorithm descriptions;
+- Input data requirements and supported formats;
+- API documentation and algorithm-specific parameters;
+- Practical examples and usage instructions;
+- Scientific publications and methodological references.
+
 ---
 
 ## Acknowledgments
@@ -107,28 +111,29 @@ Refer to the corresponding module documentation for:
 
 **INtegrated Technologies and ENhanced SEnsing for cognition and rehabilitation**
 
-This work was carried out within the framework of the **INTENSE Project**, a multidisciplinary research and development initiative aimed at developing innovative technological solutions integrating wearable sensing, artificial intelligence, neurophysiological signal processing, and robotics to support cognitive, neuromotor, and emotional rehabilitation.
+The INTENSE Project is a multidisciplinary research and development initiative aimed at creating an integrated system based on artificial intelligence-enhanced interpretation of neurophysiological signals to support cognitive, neuromotor, and affective rehabilitation.
 
-The project investigates advanced approaches for physiological monitoring and neurophysiological assessment in real-world environments, with the aim of improving the reliability, personalization, and effectiveness of assessment and rehabilitation procedures.
+The project combines wearable sensing technologies, artificial intelligence, and robotics to develop innovative solutions for patient monitoring, diagnosis, and therapy.
 
-Research activities involving EEG-based technologies include:
+Its primary objective is to support the assessment of patient performance and neurophysiological responses during rehabilitation, enabling the personalization of treatments and the adaptive delivery of cognitive and motor stimuli.
 
-- Assessment of executive function fatigue during gait execution and investigation of fall prevention strategies;
-- Neurophysiological monitoring of learning processes during robot-assisted surgical training;
-- Neurofeedback-based approaches for emotional regulation;
-- Motor imagery-based brain–computer interfaces and exergaming for Parkinson's disease rehabilitation.
-
-The computational methods collected in this repository contribute to the methodological foundations required for reliable EEG processing and quantitative neurophysiological assessment within the broader research framework of INTENSE.
+The project also addresses the integration of monitoring and rehabilitation technologies into telemedicine and telerehabilitation platforms, supporting applications in both clinical and home environments.
 
 ### Funding
 
-The INTENSE Project received financial support from the **Italian Ministry of Economic Development (Ministero dello Sviluppo Economico — MISE)**, now the **Ministry of Enterprises and Made in Italy (Ministero delle Imprese e del Made in Italy — MIMIT)**, within the *Accordi per l'Innovazione* funding programme.
+The INTENSE Project received financial support from the **Italian Ministry of Economic Development (Ministero dello Sviluppo Economico — MISE)**, now the **Ministry of Enterprises and Made in Italy (Ministero delle Imprese e del Made in Italy — MIMIT)**, within the framework of the *Accordi per l'Innovazione* funding programme, pursuant to the Ministerial Decree of 31 December 2021.
 
-<!-- Confirm official grant reference: F/310148/01/X56. -->
+<div align="center">
+
+<img src="./assets/logos/mimit.png"
+     alt="Ministry of Enterprises and Made in Italy"
+     width="200">
+
+</div>
 
 ### Project Consortium
 
-The INTENSE Project brings together academic, clinical, and technological partners with complementary expertise in biomedical engineering, neuroscience, rehabilitation, and innovative healthcare technologies.
+The INTENSE Project is coordinated by **ab medica S.p.A.** and brings together academic, clinical, and technological partners with complementary expertise in biomedical engineering, neuroscience, rehabilitation, and innovative healthcare technologies.
 
 <br>
 
@@ -154,7 +159,7 @@ The INTENSE Project brings together academic, clinical, and technological partne
       <a href="https://www.unina.it/">
         <img src="./assets/logos/federicoii.png"
              alt="University of Naples Federico II"
-             height="60">
+             height="65">
       </a>
       &nbsp;&nbsp;
       <a href="https://www.cirmis.unina.it/">
@@ -165,7 +170,7 @@ The INTENSE Project brings together academic, clinical, and technological partne
       <br><br>
       <b>University of Naples Federico II</b>
       <br>
-      <sub>CIRMiS — Interdepartmental Research Centre</sub>
+      <sub>CIRMiS — Interdepartmental Research Centre for Healthcare Management and Innovation</sub>
       <br>
       <sub>Academic and Research Partner</sub>
       <br><br>
@@ -180,6 +185,8 @@ The INTENSE Project brings together academic, clinical, and technological partne
       <br><br>
       <b>University of Salento</b>
       <br>
+      <sub>Department of Engineering for Innovation</sub>
+      <br>
       <sub>Academic and Research Partner</sub>
       <br><br>
     </td>
@@ -189,7 +196,7 @@ The INTENSE Project brings together academic, clinical, and technological partne
       <br>
       <a href="https://www.istituto-besta.it/">
         <img src="./assets/logos/besta.png"
-             alt="Istituto Neurologico Carlo Besta"
+             alt="Fondazione IRCCS Istituto Neurologico Carlo Besta"
              height="85">
       </a>
       <br><br>
@@ -206,7 +213,7 @@ The INTENSE Project brings together academic, clinical, and technological partne
              width="200">
       </a>
       <br><br>
-      <b>Humanware</b>
+      <b>Humanware S.r.l.</b>
       <br>
       <sub>Technology Partner</sub>
       <br><br>
@@ -217,25 +224,33 @@ The INTENSE Project brings together academic, clinical, and technological partne
 <br>
 
 ### Further Information
-[INTENSE Project — Official project presentation](https://abmedica.it/news/intense-per-supportare-la-riabilitazione-cognitiva-neuromotoria-e-affettiva/)
+
+- [INTENSE Project — Official project presentation](https://abmedica.it/news/intense-per-supportare-la-riabilitazione-cognitiva-neuromotoria-e-affettiva/)
 
 ---
 
 ## Citation
 
-If you use the software implementations provided in this repository in academic or scientific work, please acknowledge the corresponding software contribution and cite the relevant methodological publications listed in the module-specific documentation.
+If you use the software provided in this repository in academic or scientific work, please cite the relevant scientific publications and acknowledge the corresponding software contributions.
 
-When appropriate, please also acknowledge the INTENSE Project.
+Each module includes dedicated documentation reporting publications resulting from the INTENSE Project and the methodological literature supporting its implementation.
+
+- [Improved Riemannian Potato Field (iRPF)](./iRPF/)
+- [Multivariate Empirical Mode Decomposition – Artifact Subspace Reconstruction (MEMD-ASR)](./MEMD-ASR/)
+- [Riemannian Co-Registration (RCoR)](./RCoR/)
+- [PeakFrequency](./PeakFrequency/)
+
+When appropriate, please also acknowledge the INTENSE Project and its financial support.
 
 ---
 
 ## Contributing
 
-Scientific discussions, methodological suggestions, software improvements, and contributions aimed at enhancing reproducibility are welcome.
+Scientific discussions, methodological suggestions, and software contributions are welcome.
 
-Users are encouraged to report issues, propose improvements, and provide feedback through the [GitHub Issues](https://github.com/Lucreziadimarino/INTENSE/issues) section.
+Users are encouraged to report issues, propose improvements, and provide reproducible examples through the [GitHub Issues](https://github.com/Lucreziadimarino/INTENSE/issues) section of the repository.
 
-When reporting an issue, please include the affected module, the software environment, and a minimal reproducible example whenever possible.
+When reporting an issue, please specify the affected module, software environment, input data representation, algorithm parameters, and a minimal reproducible example whenever possible.
 
 ---
 
@@ -243,7 +258,7 @@ When reporting an issue, please include the affected module, the software enviro
 
 This repository is released under the [MIT License](./LICENSE).
 
-The software may be freely used, modified, and distributed for research, educational, and commercial purposes, subject to the conditions specified in the license.
+The original copyright notices and software attribution must be preserved in accordance with the license terms.
 
 Third-party software and external dependencies remain subject to their respective licenses.
 
