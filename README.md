@@ -66,7 +66,7 @@ The INTENSE Biosignal Processing Toolkit comprises four complementary methodolog
 
 | Method | Research Objective | Processing Stage | Description | Documentation |
 | :--- | :--- | :--- | :--- | :---: |
-| **Improved Riemannian Potato Field (iRPF)** | Biosignal processing and classification on portable devices | Artifact detection | Automatic EEG artifact detection and signal quality assessment based on Riemannian geometry. | [Explore →](./iRPF/) |
+| **Improved Riemannian Potato Field (iRPF)** | Biosignal processing and classification on portable devices | Artifact detection | Automatic EEG artifact detection and signal quality assessment based on Riemannian geometry. | [Explore →](./potato/) |
 | **Multivariate Empirical Mode Decomposition – Artifact Subspace Reconstruction (MEMD-ASR)** | Biosignal processing and classification on portable devices | Artifact correction | Artifact attenuation in low-density EEG recordings through multivariate signal decomposition and subspace reconstruction. | [Explore →](./MEMD-ASR/) |
 | **Riemannian Co-Registration (RCoR)** | Generalization in biosignal classification | Spatial alignment | Spatial alignment of covariance-based EEG representations to address inter-subject variability while preserving their individual eigenvalue distributions. | [Explore →](./RCoR/) |
 | **PeakFrequency** | Generalization in biosignal classification | Frequency alignment support | Automated estimation of individual EEG spectral peak frequencies, accounting for the aperiodic spectral component, to support inter-subject alignment in the frequency domain. | [Explore →](./PeakFrequency/) |
