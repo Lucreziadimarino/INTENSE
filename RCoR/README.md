@@ -983,7 +983,10 @@ When reporting an issue, please specify the software environment, input matrix r
 
 ### INTENSE Project Publications
 
+- Di Marino, L., Moccaldi, N., Congedo, M., Nalin, M., Picciafuoco, M., Duran, D., Visani, E., Lanteri, P., & Arpaia, P. (2026). **Riemannian Geometry-Based Identification of Wearable EEG Features for Assessing Mindfulness Expertise Development in Patients with High-Frequency Migraine.** 2026 IEEE International Conference on Metrology for eXtended Reality, Artificial Intelligence and Neural Engineering (MetroXRAINE).
+
 - Arpaia, P., Congedo, M., Di Marino, L., Visani, E., Grazzi, L., Lanteri, P., Moccaldi, N., Nalin, M., Robbio, R., & Duran, D. (2025). **Riemannian Geometry Methods for Enhancing EEG-Based Assessment of Mindfulness Treatment in Migraine.** 2025 IEEE International Conference on Metrology for eXtended Reality, Artificial Intelligence and Neural Engineering (MetroXRAINE), pp. 1278–1283. [DOI: 10.1109/MetroXRAINE66377.2025.11340384](https://doi.org/10.1109/MetroXRAINE66377.2025.11340384).
+
 
 ### Methodological References
 
