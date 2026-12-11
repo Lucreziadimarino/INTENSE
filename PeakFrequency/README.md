@@ -751,9 +751,11 @@ When reporting an issue, please specify the software environment, input spectral
 
 ## References
 
+
 ### INTENSE Project Publications
 
 - Di Marino, L., Moccaldi, N., Fiore, G., Congedo, M., & Arpaia, P. (2026). **Improving the accuracy in EEG Spectral Peak Identification: A Julia open-source package.** 2026 IEEE International Conference on Metrology for eXtended Reality, Artificial Intelligence and Neural Engineering (MetroXRAINE).
+
 
 ### Methodological References
 
